@@ -20,23 +20,23 @@ class Registry final
 public:
     /**
      * @brief Get test registry.
-     * 
+     *
      * @return Reference to the singleton test registry.
      */
     [[nodiscard]] static Registry& instance() noexcept;
 
     /**
      * @brief Add new test case.
-     * 
+     *
      * @param[in] testCase Test case to add.
-     * 
+     *
      * @return True if the test case was added, false otherwise.
      */
     bool add(const Case& testCase) noexcept;
 
     /**
      * @brief Get test cases.
-     * 
+     *
      * @return Stored test cases.
      */
     const CaseList& testCases() const noexcept;
@@ -49,7 +49,7 @@ public:
 private:
     Registry() noexcept;
     ~Registry() noexcept = default;
-    
+
     bool caseExists(const Case& testCase) const noexcept;
 
     /** Stored test cases. */

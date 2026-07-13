@@ -15,9 +15,12 @@
  */
 #define TEST(suite, name)                                                              \
     static void suite##_##name##_testFunc();                                           \
-    namespace {                                                                        \
-    struct suite##_##name##_registrar {                                                \
-        suite##_##name##_registrar() {                                                 \
+    namespace                                                                          \
+    {                                                                                  \
+    struct suite##_##name##_registrar                                                  \
+    {                                                                                  \
+        suite##_##name##_registrar()                                                   \
+        {                                                                              \
             yrgo::test::impl::Case testCase{#suite, #name, suite##_##name##_testFunc}; \
             yrgo::test::impl::Registry::instance().add(testCase);                      \
         }                                                                              \
@@ -30,18 +33,18 @@
  *
  * @param[in] expr Expression to evaluate.
  */
-#define EXPECT_TRUE(expr)       \
-    yrgo::test::impl::expectEq( \
-        static_cast<bool>(expr), true, "EXPECT_TRUE(" #expr ")", __FILE__, __LINE__)
+#define EXPECT_TRUE(expr)                                                                         \
+    yrgo::test::impl::expectEq(static_cast<bool>(expr), true, "EXPECT_TRUE(" #expr ")", __FILE__, \
+                               __LINE__)
 
 /**
  * @brief Expect expression to be false.
  *
  * @param[in] expr Expression to evaluate.
  */
-#define EXPECT_FALSE(expr)      \
-    yrgo::test::impl::expectEq( \
-        static_cast<bool>(expr), false, "EXPECT_FALSE(" #expr ")", __FILE__, __LINE__)
+#define EXPECT_FALSE(expr)                                                                \
+    yrgo::test::impl::expectEq(static_cast<bool>(expr), false, "EXPECT_FALSE(" #expr ")", \
+                               __FILE__, __LINE__)
 
 /**
  * @brief Expect two values to be equal.
@@ -54,7 +57,7 @@
 
 /**
  * @brief Expect two values to not be equal.
- * 
+ *
  * @param[in] a First value.
  * @param[in] b Second value.
  */
@@ -68,9 +71,9 @@
  * @param[in] b Second value.
  * @param[in] tol Tolerance.
  */
-#define EXPECT_NEAR(a, b, tol) \
-    yrgo::test::impl::expectNear( \
-        (a), (b), (tol), "EXPECT_NEAR(" #a ", " #b ", " #tol ")", __FILE__, __LINE__)
+#define EXPECT_NEAR(a, b, tol)                                                             \
+    yrgo::test::impl::expectNear((a), (b), (tol), "EXPECT_NEAR(" #a ", " #b ", " #tol ")", \
+                                 __FILE__, __LINE__)
 
 namespace yrgo::test
 {

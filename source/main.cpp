@@ -10,30 +10,21 @@
  *
  *        Add two integers and expect the result to be exact.
  */
-TEST(Math, Addition)
-{
-    EXPECT_EQ(2 + 3, 5);
-}
+TEST(Math, Addition) { EXPECT_EQ(2 + 3, 5); }
 
 /**
  * @brief Test floating-point division.
  *
  *        Divide 1 by 3 and expect the result to be within tolerance.
  */
-TEST(Math, FloatingPoint)
-{
-    EXPECT_NEAR(1.0 / 3.0, 0.333, 1e-3);
-}
+TEST(Math, FloatingPoint) { EXPECT_NEAR(1.0 / 3.0, 0.333, 1e-3); }
 
 /**
  * @brief Test integer inequality.
  *
  *        Compare two different integers and expect them to be unequal.
  */
-TEST(Math, Inequality)
-{
-    EXPECT_NE(2 + 3, 6);
-}
+TEST(Math, Inequality) { EXPECT_NE(2 + 3, 6); }
 
 /**
  * @brief Test boolean expressions.
@@ -51,7 +42,4 @@ TEST(Logic, BooleanChecks)
  *
  * @return 0 on success, or -1 on failure.
  */
-int main()
-{
-    return yrgo::test::runAllTests() ? 0 : -1;
-}
+int main() { return yrgo::test::runAllTests() ? 0 : -1; }

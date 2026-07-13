@@ -2,8 +2,8 @@
  * @file Test case implementation details.
  */
 #include <iostream>
-#include <string>
 #include <stdexcept>
+#include <string>
 
 #include "yrgo/test/impl/case.h"
 

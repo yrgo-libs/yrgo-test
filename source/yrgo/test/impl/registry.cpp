@@ -16,8 +16,8 @@ namespace yrgo::test::impl
 }
 
 // -----------------------------------------------------------------------------
-bool Registry::add(const Case& testCase) noexcept 
-{ 
+bool Registry::add(const Case& testCase) noexcept
+{
     // Check test case, return false if invalid or if it already exists.
     if (!testCase.isValid()) { return false; }
     if (caseExists(testCase)) { return false; }

@@ -42,23 +42,23 @@ public:
 
     /**
      * @brief Match test cases.
-     * 
+     *
      * @param[in] other Test case to compare with.
-     * 
+     *
      * @return True on match, otherwise false.
      */
     bool operator==(const Case& other) const noexcept;
 
     /**
      * @brief Check if the test case is valid.
-     * 
+     *
      * @return True if valid, false otherwise.
      */
     bool isValid() const noexcept;
 
     /**
      * @brief Run test case.
-     * 
+     *
      * @return True on success, false on failure.
      */
     [[nodiscard]] bool run() const;
@@ -75,6 +75,5 @@ private:
 
     /** Test function. */
     Func myFunc;
-
 };
 } // namespace yrgo::test::impl
