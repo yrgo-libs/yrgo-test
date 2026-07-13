@@ -43,7 +43,7 @@ Include `yrgo/test/test.h` and use the `TEST` macro to define test cases. Each t
 
 /**
  * @brief Test the default constructor.
- * 
+ *
  *        Create an empty MyClass instance, expect the instance to be valid.
  */
 TEST(MyClass, DefaultConstructor)
@@ -65,7 +65,7 @@ TEST(MyClass, Addition)
 
 /**
  * @brief Run all test cases.
- * 
+ *
  * @return 0 on success, or -1 on failure.
  */
 int main()
@@ -76,7 +76,7 @@ int main()
 
 Failure output:
 ```
-Test case MyClass.Addition failed: EXPECT_EQ(a, b) failed: 3 != 5 (main.cpp:10)
+Test case MyClass.DefaultConstructor failed: EXPECT_EQ(obj.value(), 0) failed: 3 != 0 (main.cpp:10)
 ```
 
 ---
